@@ -1,7 +1,7 @@
 { config, pkgs, isWayland, ... }:
 let
   copyCommand =
-    if pkgs.stdenv.isDarwin then
+    if pkgs.stdenv.hostPlatform.isDarwin then
       "pbcopy"
     else if isWayland then
       "wl-copy"

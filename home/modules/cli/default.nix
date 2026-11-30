@@ -31,7 +31,8 @@
     hyperfine
     lsd
     monolith
-    nvtopPackages.full
+    # nvtopPackages.full
+    nvtop
     poppler
     resvg
     ripgrep
