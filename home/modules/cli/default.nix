@@ -4,6 +4,7 @@
   imports = [
     ./antigravity.nix
     ./aws.nix
+    ./bash.nix
     ./bat.nix
     ./claude_code.nix
     ./git.nix
