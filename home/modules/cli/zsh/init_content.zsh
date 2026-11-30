@@ -40,4 +40,7 @@ function rnd() {
   cat /dev/urandom | base64 | tr -d '\n' | fold -w "${width}" | head -n "${lines}"
 }
 
-eval "$(fnm env --use-on-cd --shell zsh)"
+# eval "$(fnm env --use-on-cd --shell zsh)"
+if [ -f "$HOME/.config/vite-plus/env" ]; then
+  . "$HOME/.config/vite-plus/env"
+fi

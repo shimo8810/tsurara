@@ -4,7 +4,7 @@
     # nodejs
     # yarn
     # volta
-    fnm
+    # fnm
     pnpm
     typescript-language-server
   ];
