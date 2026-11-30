@@ -12,6 +12,8 @@ in
   home.sessionPath =  [
     "$HOME/.local/share/vite-plus/bin"
     "$HOME/.local/share/vite-plus/fallback-bin"
+    "$HOME/bin"
+    "$HOME/.local/bin"
   ];
   xsession.enable = true;
 
